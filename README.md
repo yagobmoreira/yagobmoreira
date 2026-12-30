@@ -42,6 +42,10 @@ Sou entusiasta de IA aplicada ao desenvolvimento e procuro estar sempre atualiza
 - **Qualidade e entrega:** combino revisão automatizada de pull requests (CodeRabbit), gates de CI e revisão humana para manter previsibilidade sem abrir mão da qualidade.
 - **Aprendizado contínuo:** testo novas ferramentas e modelos, acompanho lançamentos e levo para o fluxo apenas o que traz ganho real de produtividade e qualidade.
 
+## Software factory
+
+Estruturo meu trabalho com agentes de IA em um modelo de software factory: papéis especializados (construção, integração, revisão, infraestrutura e design), fila de tarefas com contratos e dependências explícitas, revisão em dois eixos antes do commit e gates automáticos de qualidade. A decisão e a validação final continuam humanas, com foco em previsibilidade, rastreabilidade e qualidade.
+
 ## Certificações
 
 - AWS Certified Solutions Architect Associate (06/2025)
