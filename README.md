@@ -1,58 +1,65 @@
-<a href="https://www.linkedin.com/in/yagobmoreira/" target="_blank">
-  <img src="https://i.ibb.co/Kx2GSrT/linkedin.png" width="48px" height="48px">
-</a>
+# Yago Borges Moreira
 
-<br />
+**Tech Lead & Desenvolvedor Full Stack**  
+Teresina, PI · 100% remoto
 
-## Sobre mim 🚀
+[LinkedIn](https://www.linkedin.com/in/yagobmoreira) · [E-mail](mailto:yagomoreira@gmail.com) · [GitHub](https://github.com/yagobmoreira)
 
-Olá, me chamo **Yago Borges Moreira**, sou de Teresina - Piauí, Brasil e sou Desenvolvedor Web. Possuo experiência com Javascript, TypeScript, NodeJs, React, SQL, NoSQL, Docker. Atualmente tenho estudado Java (versão 17), desde os fundamentos da linguaguem até o desenvolvimento de aplicações web com Spring, além de fundamentos de Cloud com AWS.
+## Sobre
 
-💡 Gosto de explorar novas tecnologias e usá-las para construir coisas legais.\
-🎓 Sou bacharel em Engenharia Elétrica pela Universidade Federal do Piauí.\
-💻 Possuo curso de Desenvolvimento Web Full Stack pela Trybe Escola de Tecnologia.\
-📫 Por favor, envie um email para **yagomoreira@gmail.com** para me encontrar.
+Sou Tech Lead e Desenvolvedor Full Stack. Atuo de ponta a ponta no ciclo de desenvolvimento de software: arquitetura, modelagem de dados, APIs, interfaces, testes, deploy e sustentação em produção.
 
-## Tecnologias e ferramentas
+Na **Teamsoft** desde 2024, atuo como Tech Lead desde fevereiro de 2026. Lidero tecnicamente times de até 4 desenvolvedores em uma software house com cerca de 7 clientes, 10 projetos e 30 repositórios. Apoio arquitetura, code review, mentoria e priorização com stakeholders, em aplicações usadas por centenas de pessoas e sistemas que atendem milhares de usuários.
 
-### Front-End
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript)
-![React](https://img.shields.io/badge/-React-000?&logo=React)
-![Redux](https://img.shields.io/badge/-Redux-000?&logo=Redux&logoColor=purple)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-000?&logo=BootStrap)
-![NextJS](https://img.shields.io/badge/-NextJS-000?&logo=Next.js)
-![Vite](https://img.shields.io/badge/-Vite-000?logo=vite)
-![Jest](https://img.shields.io/badge/-Jest-000?logo=jest)
-![Vitest](https://img.shields.io/badge/-Vitest-000?logo=vitest)
-![Angular](https://img.shields.io/badge/Angular-000?logo=angular)
+Trabalho principalmente com **TypeScript, Node.js, NestJS, React e AWS**, com foco em qualidade, performance e entregas previsíveis.
 
-### Back-End
-![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js)
-![Express](https://img.shields.io/badge/-Express-000?&logo=express)
-![Fastify](https://img.shields.io/badge/-Fastify-000?logo=fastify)
-![Prisma](https://img.shields.io/badge/-Prisma-000?logo=prisma)
-![Sequelize](https://img.shields.io/badge/-Sequelize-000?logo=sequelize)
-![Mocha](https://img.shields.io/badge/-Mocha-000?logo=mocha)
-![Java](https://img.shields.io/badge/-Java-000)
-![Spring](https://img.shields.io/badge/-Spring-000?logo=spring)
+## Resultados
 
-### DevOps
-![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker)
-![Linux](https://img.shields.io/badge/-Linux-000?&logo=Linux)
-![AWS](https://img.shields.io/badge/-AWS-000?logo=amazonwebservices&logoColor=orange)
+- Reduzi o tempo de abertura da página de anúncio de ~3,6 s para ~12 ms.
+- Acelerei em ~6x a geração de relatórios do backoffice (1.133 ms para 191 ms).
+- Automatizei a aprovação de anfitriões ao ativar a conta Stripe, liberando anúncios sem aprovação manual no fluxo padrão.
+- Mantive um monorepo TypeScript com 3.500+ testes automatizados e gates de CI.
+- Contribuí para 95% de cumprimento do SLA na sustentação de aplicações de logística e gestão de estoque.
+- Apoiei cerca de 150 alunos como instrutor de frontend na Trybe (HTML, CSS, JavaScript, React e testes).
 
-### Databases
-![Postgres](https://img.shields.io/badge/PostgreSQL-000?logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-000?&logo=MySQL)
-![SQLite](https://img.shields.io/badge/-SQLite-000?logo=sqlite)
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
+## Stack
 
-**GitHub Stats** 
+- **Linguagens:** TypeScript, JavaScript, SQL, HTML5, CSS3
+- **Backend:** Node.js, NestJS, Express, Fastify, APIs REST, Supabase (Edge Functions, Auth/GoTrue, PostgREST)
+- **Frontend:** React, Next.js, React Native, Redux, Tailwind CSS, SASS, Vite
+- **Dados:** PostgreSQL, MySQL, Oracle, Redis, NoSQL, TypeORM, Prisma
+- **Cloud & DevOps:** AWS (EC2, ECS, ECR, RDS, Lambda, VPC, S3, SQS, EventBridge, DynamoDB), Azure, Google Cloud (Firebase, Maps), Docker, CI/CD, Linux, Nginx, Cloudflare
+- **Qualidade:** Jest, Vitest, testes automatizados, code review
+- **IA:** IA generativa e agentes de IA no fluxo de desenvolvimento
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yagobmoreira&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)  ![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=yagobmoreira&layout=compact&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
-<br />
-<br />
+## Projetos em destaque
 
+| Projeto | O que é | Stack |
+|---|---|---|
+| [gerenciador-pedidos-AWS](https://github.com/yagobmoreira/gerenciador-pedidos-AWS) | Arquitetura serverless orientada a eventos para processamento de pedidos e arquivos na AWS, com filas FIFO, DLQ, barramento de eventos e notificações de erro. | AWS, API Gateway, Lambda, SQS, EventBridge, DynamoDB, S3, SNS |
+| [todo-microsaas](https://github.com/yagobmoreira/todo-microsaas) | Sistema de tarefas no modelo micro-SaaS, com autenticação e planos de assinatura via Stripe. | Next.js, React, TypeScript, Prisma, NextAuth, Stripe |
+| [inorbit](https://github.com/yagobmoreira/inorbit) | Aplicação de planejamento de metas com cadastro, conclusão e listagem de metas. | React, TypeScript, Fastify, Drizzle, Tailwind CSS, Docker |
+| [soccer-leaderboard-api](https://github.com/yagobmoreira/soccer-leaderboard-api) | API REST para gestão de partidas de futebol, com autenticação e documentação Swagger. | TypeScript, Express, MySQL, Sequelize, JWT, Docker |
 
-⭐️ Baseado em [ocodista](https://github.com/ocodista)
+## Certificações
+
+- AWS Certified Solutions Architect Associate (06/2025)
+- AWS Certified Developer Associate (09/2025)
+- AWS Certified Cloud Practitioner (11/2024)
+- IA Generativa com AWS, Trybe (07/2024)
+
+## Formação
+
+- Bacharelado em Engenharia Elétrica, Universidade Federal do Piauí (2012 a 2017)
+- Intercâmbio em Engenharia Elétrica, Universidad de Zaragoza (2015 a 2016)
+- Desenvolvimento Web Full Stack, Trybe (2023 a 2024)
+
+## Idiomas
+
+Português (nativo) · Espanhol (avançado) · Inglês (intermediário, técnico)
+
+## Contato
+
+- LinkedIn: [yagobmoreira](https://www.linkedin.com/in/yagobmoreira)
+- E-mail: [yagomoreira@gmail.com](mailto:yagomoreira@gmail.com)
+- GitHub: [yagobmoreira](https://github.com/yagobmoreira)
