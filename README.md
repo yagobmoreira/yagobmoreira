@@ -9,7 +9,7 @@ Teresina, PI · 100% remoto
 
 Sou Tech Lead e Desenvolvedor Full Stack. Atuo de ponta a ponta no ciclo de desenvolvimento de software: arquitetura, modelagem de dados, APIs, interfaces, testes, deploy e sustentação em produção.
 
-Na **Teamsoft** desde 2024, atuo como Tech Lead desde fevereiro de 2026. Lidero tecnicamente times de até 4 desenvolvedores em uma software house com cerca de 7 clientes, 10 projetos e 30 repositórios. Apoio arquitetura, code review, mentoria e priorização com stakeholders, em aplicações usadas por centenas de pessoas e sistemas que atendem milhares de usuários.
+Na **Teamsoft** desde 2024, atuo como Tech Lead desde fevereiro de 2026. Lidero tecnicamente times de até 4 desenvolvedores, já contribui com mais de 10 clientes, diversos projetos que contabilizam mais de 30 repositórios. Apoio arquitetura, code review, mentoria e priorização com stakeholders, em aplicações usadas por centenas de pessoas e sistemas que atendem milhares de usuários.
 
 Trabalho principalmente com **TypeScript, Node.js, NestJS, React e AWS**, com foco em qualidade, performance e entregas previsíveis.
 
@@ -38,8 +38,6 @@ Trabalho principalmente com **TypeScript, Node.js, NestJS, React e AWS**, com fo
 |---|---|---|
 | [gerenciador-pedidos-AWS](https://github.com/yagobmoreira/gerenciador-pedidos-AWS) | Arquitetura serverless orientada a eventos para processamento de pedidos e arquivos na AWS, com filas FIFO, DLQ, barramento de eventos e notificações de erro. | AWS, API Gateway, Lambda, SQS, EventBridge, DynamoDB, S3, SNS |
 | [todo-microsaas](https://github.com/yagobmoreira/todo-microsaas) | Sistema de tarefas no modelo micro-SaaS, com autenticação e planos de assinatura via Stripe. | Next.js, React, TypeScript, Prisma, NextAuth, Stripe |
-| [inorbit](https://github.com/yagobmoreira/inorbit) | Aplicação de planejamento de metas com cadastro, conclusão e listagem de metas. | React, TypeScript, Fastify, Drizzle, Tailwind CSS, Docker |
-| [soccer-leaderboard-api](https://github.com/yagobmoreira/soccer-leaderboard-api) | API REST para gestão de partidas de futebol, com autenticação e documentação Swagger. | TypeScript, Express, MySQL, Sequelize, JWT, Docker |
 
 ## Certificações
 
