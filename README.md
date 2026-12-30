@@ -32,13 +32,6 @@ Trabalho principalmente com **TypeScript, Node.js, NestJS, React e AWS**, com fo
 - **Qualidade:** Jest, Vitest, testes automatizados, code review
 - **IA:** IA generativa e agentes de IA no fluxo de desenvolvimento
 
-## Projetos em destaque
-
-| Projeto | O que é | Stack |
-|---|---|---|
-| [gerenciador-pedidos-AWS](https://github.com/yagobmoreira/gerenciador-pedidos-AWS) | Arquitetura serverless orientada a eventos para processamento de pedidos e arquivos na AWS, com filas FIFO, DLQ, barramento de eventos e notificações de erro. | AWS, API Gateway, Lambda, SQS, EventBridge, DynamoDB, S3, SNS |
-| [todo-microsaas](https://github.com/yagobmoreira/todo-microsaas) | Sistema de tarefas no modelo micro-SaaS, com autenticação e planos de assinatura via Stripe. | Next.js, React, TypeScript, Prisma, NextAuth, Stripe |
-
 ## Certificações
 
 - AWS Certified Solutions Architect Associate (06/2025)
