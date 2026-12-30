@@ -32,6 +32,16 @@ Trabalho principalmente com **TypeScript, Node.js, NestJS, React e AWS**, com fo
 - **Qualidade:** Jest, Vitest, testes automatizados, code review
 - **IA:** IA generativa e agentes de IA no fluxo de desenvolvimento
 
+## Como uso IA no dia a dia
+
+Sou entusiasta de IA aplicada ao desenvolvimento e procuro estar sempre atualizado com novas ferramentas e práticas. Uso IA como apoio ao raciocínio e à execução, sempre com revisão humana e validação por testes:
+
+- **Revisão de código:** uso subagentes em paralelo para revisar mudanças em dois eixos (qualidade técnica e aderência à especificação) antes do code review do time.
+- **Desenvolvimento:** uso agentes de código no editor e no terminal (como Gemini CLI e T3 Code) para apoiar investigação, implementação, testes, refatoração e documentação.
+- **Contexto e padronização:** mantenho instruções e skills versionadas nos repositórios (como `AGENTS.md`) para que os agentes sigam os padrões do projeto e atuem com limites claros.
+- **Qualidade e entrega:** combino revisão automatizada de pull requests (CodeRabbit), gates de CI e revisão humana para manter previsibilidade sem abrir mão da qualidade.
+- **Aprendizado contínuo:** testo novas ferramentas e modelos, acompanho lançamentos e levo para o fluxo apenas o que traz ganho real de produtividade e qualidade.
+
 ## Certificações
 
 - AWS Certified Solutions Architect Associate (06/2025)
